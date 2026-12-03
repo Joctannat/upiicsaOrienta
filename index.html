@@ -39,6 +39,7 @@ footer{background:#29101c;color:#f2e8ed;padding:38px 24px}.footer-inner{max-widt
 .survey{margin:26px 0 0;background:linear-gradient(120deg,#64152f,#8b2347);color:#fff;border-radius:17px;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:var(--shadow);position:relative;overflow:hidden}.survey:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #ffffff1c;border-radius:50%;right:-60px;top:-110px;box-shadow:0 0 0 30px #ffffff08}.survey-text{display:flex;align-items:center;gap:15px;position:relative;z-index:1}.survey-ico{height:46px;width:46px;flex:none;border-radius:14px;background:#ffffff1a;border:1px solid #ffffff40;display:grid;place-items:center;font-size:1.3rem}.survey-text b{display:block;font-size:1.02rem;line-height:1.4}.survey-text small{color:#f0dbe3;font-size:.8rem}.survey .btn{position:relative;z-index:1;flex:none;background:var(--gold);color:#3b0d20}
 .team{background:#fff;border:1px solid var(--line);border-radius:17px;padding:22px 24px;margin-bottom:18px;box-shadow:0 5px 20px #21101a05}.team .kicker{margin-bottom:12px}.team-list{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}.team-list li{display:flex;align-items:center;gap:9px;background:#f8edf1;border:1px solid #efdbe3;border-radius:30px;padding:7px 15px 7px 8px;font-size:.88rem;font-weight:650;color:var(--wine)}.team-list li:before{content:attr(data-i);height:26px;width:26px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:800}
 @media(max-width:580px){.survey{flex-direction:column;align-items:flex-start}.survey .btn{width:100%}}
+.video-art{text-decoration:none;cursor:pointer;transition:.2s;font-size:2rem}.video-art:hover{filter:brightness(1.18)}.video-art:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
 </style>
 </head>
 <body>
@@ -66,7 +67,7 @@ footer{background:#29101c;color:#f2e8ed;padding:38px 24px}.footer-inner{max-widt
 
 <div class="survey">
  <div class="survey-text"><span class="survey-ico">📝</span><span><b>Si obtuviste información de esta página por favor contesta la próxima encuesta</b><small>Tu opinión nos ayuda a mejorar esta guía para la comunidad UPIICSA.</small></span></div>
- <a class="btn" href="https://forms.gle/hrVvW5tU9gD7nxhw9" target="_blank" rel="noopener">Contestar encuesta ↗</a>
+ <a class="btn" href="#" target="_blank" rel="noopener">Contestar encuesta ↗</a>
 </div>
 
 <section class="section" id="temas">
@@ -109,11 +110,11 @@ footer{background:#29101c;color:#f2e8ed;padding:38px 24px}.footer-inner{max-widt
 <section class="section" id="videos">
  <div class="section-head"><div><div class="kicker">Aprende en pocos minutos</div><h2>Videos de orientación</h2><p class="lead">Cinco cápsulas para explicar los procesos más consultados por estudiantes. Los espacios están listos para insertar los enlaces de YouTube cuando publiquen sus videos.</p></div></div>
  <div class="video-grid">
-  <article class="video"><div class="video-art">▶<span>VIDEO 01</span></div><div class="video-body"><small>Nuevo ingreso</small><h3>Tu llegada al IPN</h3><p>Convocatoria y primeros pasos.</p></div></article>
-  <article class="video"><div class="video-art">▶<span>VIDEO 02</span></div><div class="video-body"><small>Plataformas</small><h3>Conoce el SAES</h3><p>Acceso y consulta académica.</p></div></article>
-  <article class="video"><div class="video-art">▶<span>VIDEO 03</span></div><div class="video-body"><small>Inscripción</small><h3>Materias y horarios</h3><p>Guía de reinscripción.</p></div></article>
-  <article class="video"><div class="video-art">▶<span>VIDEO 04</span></div><div class="video-body"><small>Evaluaciones</small><h3>Todo sobre ETS</h3><p>Registro y convocatoria.</p></div></article>
-  <article class="video"><div class="video-art">▶<span>VIDEO 05</span></div><div class="video-body"><small>Situación escolar</small><h3>Dictámenes</h3><p>Requisitos y orientación.</p></div></article>
+  <article class="video"><a class="video-art" href="#" target="_blank" rel="noopener" aria-label="Ver VIDEO 01">▶<span>VIDEO 01</span></a><div class="video-body"><small>Nuevo ingreso</small><h3>Tu llegada al IPN</h3><p>Convocatoria y primeros pasos.</p></div></article>
+  <article class="video"><a class="video-art" href="https://youtu.be/hawwYlrK0nY?si=0kDWomXBvOfs0hK3" target="_blank" rel="noopener" aria-label="Ver VIDEO 02">▶<span>VIDEO 02</span></a><div class="video-body"><small>Plataformas</small><h3>Conoce el SAES</h3><p>Acceso y consulta académica.</p></div></article>
+  <article class="video"><a class="video-art" href="#" target="_blank" rel="noopener" aria-label="Ver VIDEO 03">▶<span>VIDEO 03</span></a><div class="video-body"><small>Inscripción</small><h3>Materias y horarios</h3><p>Guía de reinscripción.</p></div></article>
+  <article class="video"><a class="video-art" href="#" target="_blank" rel="noopener" aria-label="Ver VIDEO 04">▶<span>VIDEO 04</span></a><div class="video-body"><small>Evaluaciones</small><h3>Todo sobre ETS</h3><p>Registro y convocatoria.</p></div></article>
+  <article class="video"><a class="video-art" href="#" target="_blank" rel="noopener" aria-label="Ver VIDEO 05">▶<span>VIDEO 05</span></a><div class="video-body"><small>Situación escolar</small><h3>Dictámenes</h3><p>Requisitos y orientación.</p></div></article>
  </div>
 </section>
 
@@ -153,13 +154,10 @@ footer{background:#29101c;color:#f2e8ed;padding:38px 24px}.footer-inner{max-widt
 <div class="team">
  <div class="kicker">Equipo del proyecto</div>
  <ul class="team-list">
-  <li data-i="1">Reyes Hernandez Eder Axel</li>
-  <li data-i="2">Amaury Jersaim Casique Ortiz</li>
-  <li data-i="3">Nicolás Camarillo Aldo Gael</li>
-  <li data-i="4">López López Joctan Natanael Isbac</li>
-  <li data-i="5">Díaz Andrés Ageo Antonio</li>
-
-
+  <li data-i="1">Nombre Apellido</li>
+  <li data-i="2">Nombre Apellido</li>
+  <li data-i="3">Nombre Apellido</li>
+  <li data-i="4">Nombre Apellido</li>
  </ul>
 </div>
 <div class="callout"><b>Importante:</b> UPIICSA TE ORIENTA es un proyecto estudiantil independiente. No es un sitio oficial del IPN ni está afiliado a Gestión Escolar. La información es de carácter orientativo; fechas, requisitos y decisiones oficiales deben confirmarse en los canales institucionales.</div>
